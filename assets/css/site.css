@@ -154,6 +154,13 @@ main, .header, .footer { position: relative; z-index: 1; }
 .product-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 28px; padding-bottom: 3px; border-bottom: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); color: var(--accent); font-weight: 600; }
 .product-link span { transition: transform .25s; }
 .product-link:hover span { transform: translateX(5px); }
+.product-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 28px; }
+.product-links .product-link { margin-top: 0; }
+.store-link { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 99px; background: rgba(255, 255, 255, .03); color: var(--ink); font-size: 13px; font-weight: 600; transition: border-color .25s, background .25s; }
+.store-link:hover { border-color: color-mix(in srgb, var(--accent) 60%, transparent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.tablet { width: 100%; border: 8px solid #1E293B; border-radius: 22px; overflow: hidden; background: #05070C; box-shadow: 0 40px 80px -30px rgba(250, 204, 21, .3); transform: perspective(1200px) rotateY(-6deg) rotateX(2deg); transition: transform .6s cubic-bezier(.2, .8, .2, 1); }
+.product:hover .tablet { transform: perspective(1200px) rotateY(0) rotateX(0); }
+.tablet img { display: block; width: 100%; height: auto; }
 
 .product-visual { position: relative; min-height: 320px; display: grid; place-items: center; }
 
