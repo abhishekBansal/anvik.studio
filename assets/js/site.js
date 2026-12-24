@@ -36,7 +36,7 @@
   function initRotator() {
     const rotator = $('[data-rotator]')
     if (!rotator || reducedMotion) return
-    const words = ['care.', 'craft.', 'focus.', 'no ads.', 'privacy.']
+    const words = ['more fun.', 'easier.', 'calmer.']
     const word = $('em', rotator)
     let index = 0
     setInterval(() => {
