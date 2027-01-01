@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deep Glow | Grow the biggest glowing snake in the reef</title>
+  <meta name="description" content="Deep Glow is a glowing deep-sea snake game from anvik.studio. Eat, grow and steal the crown in offline solo modes or live multiplayer. One-finger controls, no account, no ads. On Android and in your browser.">
+  <meta name="theme-color" content="#0A2438">
+  <link rel="canonical" href="https://anvik.studio/deepglow/">
+  <link rel="icon" type="image/png" href="/assets/images/deepglow-logo.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="anvik.studio">
+  <meta property="og:url" content="https://anvik.studio/deepglow/">
+  <meta property="og:title" content="Deep Glow | Grow the biggest glowing snake in the reef">
+  <meta property="og:description" content="Eat, grow and steal the crown. Solo modes offline or live multiplayer. No account, no ads.">
+  <meta property="og:image" content="https://anvik.studio/assets/images/deepglow-og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@studioanvik">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Deep Glow",
+    "url": "https://anvik.studio/deepglow/",
+    "description": "A glowing deep-sea snake game. Eat, grow and take the crown in offline solo modes or live multiplayer.",
+    "genre": "Arcade",
+    "gamePlatform": ["Android", "Web browser"],
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Android, Web",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=studio.anvik.deepglow",
+    "image": "https://anvik.studio/assets/images/deepglow-og.jpg",
+    "publisher": { "@type": "Organization", "@id": "https://anvik.studio/#org", "name": "anvik.studio", "url": "https://anvik.studio/" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="/assets/js/site.js?v=2" defer></script>
+  <style>
+    :root { --accent: #22D3EE; }
+    .glow--one { background: radial-gradient(circle, #0E7490, transparent 65%); }
+    .glow--two { background: radial-gradient(circle, #7C3AED, transparent 65%); }
+    .eyebrow { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#modes">Skip to game modes</a>
+  <canvas class="field" data-field aria-hidden="true"></canvas>
+  <div class="glow glow--one" aria-hidden="true"></div>
+  <div class="glow glow--two" aria-hidden="true"></div>
+
+  <header class="header" data-header>
+    <a class="brand" href="/" aria-label="anvik.studio home">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36">
+      <span>anvik<span class="muted">.studio</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#modes">Modes</a>
+      <a href="#screens">Screens</a>
+      <a href="/#products">All apps</a>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=studio.anvik.deepglow&amp;referrer=utm_source%3Danvik.studio%26utm_medium%3Dlanding_page%26utm_campaign%3Ddeepglow" target="_blank" rel="noopener">Get the game</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="app-hero">
+      <div>
+        <img class="app-hero-icon" src="/assets/images/deepglow-logo.png" alt="Deep Glow icon" width="88" height="88">
+        <p class="pill"><span class="dot"></span> Early access · Android &amp; web</p>
+        <h1>Grow. Hunt.<br><em>Wear the crown.</em></h1>
+        <p class="hero-lede">Deep Glow is a glowing deep-sea snake game. Eat glowing food, outgrow the hunters around you and take the crown. The bigger snake always wins a collision, so pick your fights.</p>
+        <div class="hero-actions">
+          <a class="button button--accent" href="https://play.google.com/store/apps/details?id=studio.anvik.deepglow&amp;referrer=utm_source%3Danvik.studio%26utm_medium%3Dlanding_page%26utm_campaign%3Ddeepglow" target="_blank" rel="noopener"><img src="/assets/images/google-play.png" alt="" width="16" height="16"> Get it on Google Play</a>
+          <a class="button button--ghost" href="https://deepglow.in" target="_blank" rel="noopener">Play in your browser <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="tablet tablet--glow" data-reveal>
+        <img src="/assets/images/products/deepglow-battleground.webp" alt="A live Battleground round in Deep Glow: several glowing snakes of different sizes in one dark reef, with the crown leaderboard at the top" width="1280" height="720">
+      </div>
+    </section>
+
+    <section class="section" id="modes" aria-labelledby="modes-title">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Modes</p>
+        <h2 id="modes-title">Four ways <em>to dive in.</em></h2>
+      </div>
+      <div class="modes">
+        <article class="mode" data-reveal>
+          <h3>Chill</h3>
+          <p>Relaxed waters, fewer hunters and plenty of room to grow.</p>
+        </article>
+        <article class="mode" data-reveal>
+          <h3>Challenge</h3>
+          <p>Aggressive hunters and real stakes, with three difficulty levels.</p>
+        </article>
+        <article class="mode" data-reveal>
+          <h3>No Mercy</h3>
+          <p>The hardest fight. Shields and swordfish power-ups keep you alive.</p>
+        </article>
+        <article class="mode" data-reveal>
+          <h3>Battleground <span class="mode-tag">BETA</span></h3>
+          <p>Live multiplayer in one shared reef. Outgrow everyone and wear the crown.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="screens" aria-labelledby="screens-title">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Screens</p>
+        <h2 id="screens-title">A reef that <em>glows back.</em></h2>
+      </div>
+      <div class="shots">
+        <figure data-reveal>
+          <img src="/assets/images/products/deepglow-reef.webp" alt="A purple snake hunting glowing pearls in a solo round, with the reef rank in the corner" loading="lazy" width="1280" height="720">
+          <figcaption>Solo: eat glowing pearls and climb the reef rank.</figcaption>
+        </figure>
+        <figure data-reveal>
+          <img src="/assets/images/products/deepglow-modes.webp" alt="The Choose Your Mode screen with Chill, Challenge, No Mercy and Battleground" loading="lazy" width="1280" height="720">
+          <figcaption>Pick your waters, from calm to no mercy.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Why you'll like it</p>
+        <h2 id="features-title">Easy to pick up, <em>hard to put down.</em></h2>
+      </div>
+      <ul class="features" data-reveal>
+        <li><strong>One finger</strong>Drag to steer and hold to boost.</li>
+        <li><strong>Plays offline</strong>Every solo mode works without a connection.</li>
+        <li><strong>No account, no ads</strong>Your settings stay on your phone.</li>
+        <li><strong>Global leaderboard</strong>Post your best runs and chase the top spot.</li>
+      </ul>
+    </section>
+
+    <section class="section connect" aria-labelledby="play-title" data-reveal>
+      <p class="eyebrow">Play now</p>
+      <h2 id="play-title">The reef is <em>waiting.</em></h2>
+      <div class="hero-actions">
+        <a class="button button--accent" href="https://play.google.com/store/apps/details?id=studio.anvik.deepglow&amp;referrer=utm_source%3Danvik.studio%26utm_medium%3Dlanding_page%26utm_campaign%3Ddeepglow" target="_blank" rel="noopener"><img src="/assets/images/google-play.png" alt="" width="16" height="16"> Get it on Google Play</a>
+        <a class="button button--ghost" href="https://deepglow.in" target="_blank" rel="noopener">Play in your browser <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span data-year>2026</span> anvik.studio. Built with care.</span>
+    <nav aria-label="Footer">
+      <a href="/">anvik.studio</a>
+      <a href="/#products">All apps</a>
+      <a href="https://deepglow.in/privacy.html" target="_blank" rel="noopener">Deep Glow privacy</a>
+      <a href="mailto:hello@anvik.studio">hello@anvik.studio</a>
+    </nav>
+  </footer>
+</body>
+</html>

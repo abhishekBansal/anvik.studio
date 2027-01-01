@@ -161,6 +161,32 @@ main, .header, .footer { position: relative; z-index: 1; }
 .tablet { width: 100%; border: 8px solid #1E293B; border-radius: 22px; overflow: hidden; background: #05070C; box-shadow: 0 40px 80px -30px rgba(250, 204, 21, .3); transform: perspective(1200px) rotateY(-6deg) rotateX(2deg); transition: transform .6s cubic-bezier(.2, .8, .2, 1); }
 .product:hover .tablet { transform: perspective(1200px) rotateY(0) rotateX(0); }
 .tablet img { display: block; width: 100%; height: auto; }
+.tablet--glow { box-shadow: 0 40px 80px -30px rgba(34, 211, 238, .35); transform: perspective(1200px) rotateY(6deg) rotateX(2deg); }
+
+/* ---------- Product landing pages ---------- */
+.app-hero { max-width: var(--max); margin: 0 auto; padding: clamp(48px, 8vw, 96px) var(--gutter) 0; display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.app-hero-icon { width: 88px; height: 88px; border-radius: 24px; border: 1px solid var(--line); box-shadow: 0 30px 80px -20px color-mix(in srgb, var(--accent) 55%, transparent); margin-bottom: 26px; }
+.app-hero h1 { margin: 0; font-size: clamp(44px, 7vw, 80px); line-height: .98; font-weight: 800; letter-spacing: -0.055em; }
+.app-hero h1 em { color: var(--accent); }
+.app-hero .hero-lede { margin-top: 22px; }
+.app-hero .hero-actions { justify-content: flex-start; }
+.app-hero .pill { margin-bottom: 20px; }
+.button--accent { background: var(--accent); color: var(--bg); box-shadow: 0 10px 40px -10px color-mix(in srgb, var(--accent) 60%, transparent); }
+.button--accent:hover { transform: translateY(-2px); }
+.button img { width: 16px; height: 16px; }
+.modes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.mode { padding: 26px 22px; border: 1px solid var(--line); border-radius: 22px; background: rgba(12, 15, 23, .75); transition: border-color .3s, transform .3s; }
+.mode:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); transform: translateY(-4px); }
+.mode h3 { margin: 0 0 8px; font-size: 19px; letter-spacing: -0.02em; }
+.mode p { margin: 0; color: var(--muted); font-size: 15px; }
+.mode-tag { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 6px; border: 1px solid rgba(250, 204, 21, .4); color: #FDE68A; font: 500 10px/1.6 var(--mono); letter-spacing: .1em; vertical-align: middle; }
+.shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; border-radius: 18px; border: 1px solid var(--line); }
+.shots figcaption { margin-top: 10px; color: var(--quiet); font-size: 13px; }
+.features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 28px; margin: 0; padding: 0; list-style: none; }
+.features li { padding: 18px 20px; border: 1px solid var(--line); border-radius: 18px; background: rgba(12, 15, 23, .6); color: #CBD5E1; }
+.features strong { display: block; color: var(--ink); font-weight: 700; }
 
 .product-visual { position: relative; min-height: 320px; display: grid; place-items: center; }
 
@@ -243,6 +269,8 @@ main, .header, .footer { position: relative; z-index: 1; }
   .principles { grid-template-columns: 1fr; }
   .product-visual--wall { height: 360px; }
   .product-visual--phones { min-height: 440px; }
+  .app-hero { grid-template-columns: 1fr; }
+  .modes { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px) {
   .nav a:not(.nav-cta) { display: none; }
@@ -252,6 +280,7 @@ main, .header, .footer { position: relative; z-index: 1; }
   .live { display: none; }
   .terminal-body { font-size: 11.5px; height: 250px; }
   .hero-orbit { inset: -12px; }
+  .modes, .shots, .features { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
